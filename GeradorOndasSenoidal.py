@@ -4,9 +4,10 @@ import matplotlib
 from matplotlib import pyplot
 from matplotlib.ticker import MultipleLocator, FuncFormatter
 import math
+from tkinter import *
+
 
 print("\t Gerador de ondas senoidais")
-
 Amplitu = float(input("\nDigite a amplitude da onda: "))
 Periodo = float(input("\nDigite o periodo da onda: "))
 Angulo = int(input("\nDigite o angulo de fase da onda: "))
