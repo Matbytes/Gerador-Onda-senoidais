@@ -10,8 +10,6 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 import math
 from tkinter import *
 
-
-
 def limpar():
     plotB.config(state=NORMAL)
     reB.destroy()
